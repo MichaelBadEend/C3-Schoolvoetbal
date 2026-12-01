@@ -32,6 +32,14 @@ header a, header a:hover{
 }
 header img{
     width: 3%;
+    margin: 10px;
+}
+header a{
+    display: block;
+    margin: 10px;
+    width: 100%;
+    color: white;
+    text-decoration: none;
 }
 
 .sidebar{
@@ -55,4 +63,8 @@ header img{
     width: 100%;
     color: white;
     text-decoration: none;
+}
+
+.sidebar nav a:hover{
+    text-decoration: underline;
 }
