@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\AdminController;
+use App\Http\Controllers\TeamController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -10,5 +11,4 @@ Route::get('/', function () {
 Route::middleware(['auth', 'admin'])->group(function() {
     Route::get('/admin', [AdminController::class, 'index']);
 });
-
-// -_-
+Route::get('/teams', [TeamController::class, 'index'])->name('teams');

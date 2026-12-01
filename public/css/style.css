@@ -11,6 +11,10 @@ body{
     background: #ffffff;
     font-family: Arial, Helvetica, sans-serif;
 }
+.wrapper{
+    margin: 0 auto;
+    width: 75%;
+}
 
 header{
     top: 0px;
