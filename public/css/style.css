@@ -52,3 +52,7 @@ header img{
     color: white;
     text-decoration: none;
 }
+
+.sidebar nav a:hover{
+    text-decoration: underline;
+}
