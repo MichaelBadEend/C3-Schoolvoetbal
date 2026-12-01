@@ -26,6 +26,10 @@ header{
 header h1{
     color: white;
 }
+header a, header a:hover{
+    color: white;
+    text-decoration: none;
+}
 header img{
     width: 3%;
 }
