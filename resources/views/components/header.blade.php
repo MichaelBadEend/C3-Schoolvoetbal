@@ -8,6 +8,7 @@
         @endguest
 
         @auth
+            <a href="{{ route('registerAdmin') }}">Account creëren</a>
             <form action="{{ route('logout') }}" method="POST">
                 @csrf
                 <input type="submit" value="Logout">

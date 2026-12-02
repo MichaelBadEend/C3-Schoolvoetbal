@@ -17,7 +17,7 @@ class AdminPermission
     public function handle(Request $request, Closure $next): Response
     {
         if (!Auth::user()->is_admin) {
-            abort(403, "Tyfus mongool");
+            abort(403, "U heeft geen admin rechten");
         }
         return $next($request);
     }

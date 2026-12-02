@@ -13,9 +13,13 @@
             <nav>
                 <a href="/">Home</a>
                 <a href="{{ route('teams') }}">Alle teams</a>
-                <a href="#">Komende wedstrijden</a>
-                <a href="#">Leaderbord</a>
-                <a href="#">Maak wedstrijd</a>
+                <a href="/commingGames">Komende wedstrijden</a>
+                <a href="leaderbord">Leaderbord</a>
+                @auth
+                    @if(auth()->user()->is_admin)
+                        <a href="#">Maak competitie</a>
+                    @endif
+                @endauth
             </nav>
         </div>
         {{ $slot }}
