@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('games', function (Blueprint $table) {
             $table->id();
             $table->string('match_location');
-            $table->integer('match_time');
+            $table->dateTime('match_time');
             $table->integer('match_round');
             $table->foreignId('team_1_id')->references('id')->on('teams');
             $table->foreignId('team_2_id')->references('id')->on('teams');

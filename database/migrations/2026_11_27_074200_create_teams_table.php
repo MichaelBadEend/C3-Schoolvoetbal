@@ -17,7 +17,7 @@ return new class extends Migration
             $table->json('players');
             $table->integer('points');
             $table->integer('wins');
-            $table->boolean('in_competition');
+            $table->boolean('in_competition')->default(false);
             $table->timestamps();
         });
     }

@@ -38,3 +38,6 @@ Route::get('/leaderbord', function () {
 Route::get('/creategame', function () {
     return view('createGame');
 });
+
+// -_-
+//whitewolf69!
