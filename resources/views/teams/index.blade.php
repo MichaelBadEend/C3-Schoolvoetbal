@@ -1,8 +1,7 @@
 <x-layouts.base>
     <div class="wrapper">
-        <h1>Welkom</h1>
         <h2>Alle teams</h2>
-         <div class="gameTable">
+        <div class="teamTable">
             <table>
                 <thead>
                     <tr>
@@ -21,9 +20,8 @@
                     <tr><td>Team test</td></tr>
                 </tbody>
             </table>
-
-            <span>vs</span>
-
+        </div>
+        <div class="teamTable">
             <table>
                 <thead>
                     <tr>
