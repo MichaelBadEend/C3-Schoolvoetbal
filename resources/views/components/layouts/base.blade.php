@@ -8,27 +8,17 @@
 </head>
 <body>
     <x-header />
-
-    <div class="appLayout">
+    <main>
         <div class="sidebar">
             <nav>
                 <a href="/">Home</a>
-                <a href="#">Alle teams</a>
-                <a href="#">Komende wedstrijden</a>
-                <a href="#">Leaderbord</a>
-                @auth
-                    @if(auth()->user()->is_admin)
-                        <a href="#">Maak competitie</a>
-                    @endif
-                @endauth
+                <a href="{{ route('teams') }}">Alle teams</a>
+                <a href="/k-w">Komende wedstrijden</a>
+                <a href="leaderbord">Leaderbord</a>
+                <a href="creategame">Maak wedstrijd</a>
             </nav>
         </div>
-        <div class="content">
-            <main>
-                {{ $slot }}
-            </main>
-        </div>
-    </div>
-
+        {{ $slot }}
+    </main>
 </body>
 </html>

@@ -3,6 +3,7 @@
 use App\Actions\Fortify\CreateNewUser;
 use App\Http\Controllers\AdminController;
 use Illuminate\Http\Request;
+use App\Http\Controllers\TeamController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -26,5 +27,14 @@ Route::middleware(['auth', 'admin'])->group(function () {
 
     Route::get('/admin', [AdminController::class, 'index']);
 });
+Route::get('/teams', [TeamController::class, 'index'])->name('teams');
 
-// -_-
+Route::get('/k-w', function () {
+    return view('komendeWedstrijden');
+});
+Route::get('/leaderbord', function () {
+    return view('leaderbord');
+});
+Route::get('/creategame', function () {
+    return view('createGame');
+});

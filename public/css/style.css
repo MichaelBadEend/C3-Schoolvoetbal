@@ -11,9 +11,12 @@ body{
     background: #ffffff;
     font-family: Arial, Helvetica, sans-serif;
 }
+.wrapper{
+    margin: 0 auto;
+    width: 75%;
+}
 
 header{
-    position: fixed;
     top: 0px;
     left: 0px;
     right: 0px;
@@ -67,4 +70,23 @@ header a{
 
 .sidebar nav a:hover{
     text-decoration: underline;
+}
+
+.wrapper{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.teams{
+    display: flex;
+    flex-direction: row;
+
+}
+
+.team{
+    margin: 50px;
+    padding: 20px;
+    border: black 3px solid;
+    border-radius: 10px;
 }
