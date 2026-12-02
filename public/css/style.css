@@ -77,17 +77,42 @@ header a{
     align-items: center;
     flex-direction: column;
 }
-
-.teams{
+.gameTable{
     display: flex;
-    flex-direction: row;
-
+    align-items: flex-start;
+    gap: 35px;
+    margin-top: 20px;
 }
-
-.team{
-    margin: 50px;
-    padding: 20px;
-    border: black 3px solid;
-    border-radius: 10px;
+.gameTable span{
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    font-weight: bold;
+    margin-top: 70px;
+}
+.gameTable table{
+    width: 220px;
+    border-spacing: 0;
+    overflow: hidden;
+    border: 1px solid black;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.gameTable th{
+    padding: 12px;
+    background-color: #b0bdcc;
+    font-weight: bold;
+    text-align: center;
+    border-bottom: 1px solid black;
+}
+.gameTable td{
+    padding: 10px 20px;
+    text-align: center;
+    background-color: #f7f9fb;
+    border-bottom: 1px solid #e2e7ec;
+}
+.gameTable tbody tr:nth-child(even) td{
+    background-color: #edf1f5;
 }
 
