@@ -72,7 +72,7 @@ header a{
     text-decoration: underline;
 }
 
-.home{
+.wrapper{
     display: flex;
     align-items: center;
     flex-direction: column;

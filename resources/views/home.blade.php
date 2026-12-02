@@ -1,5 +1,5 @@
 <x-layouts.base>
-    <div class="home">
+    <div class="wrapper">
         <h1>Welkom</h1>
         <h2>Huidige wedstrijd</h2>
         <div class="teams">
