@@ -83,6 +83,16 @@ header a{
     gap: 35px;
     margin-top: 20px;
 }
+
+.allTeam{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.team{
+    margin: 50px;
+}
+
 .gameTable span{
     background: transparent;
     border: none;
