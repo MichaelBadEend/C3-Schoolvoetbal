@@ -22,8 +22,7 @@
                 </tbody>
             </table>
 
-            <span>vs</span>
-
+            
             <table>
                 <thead>
                     <tr>
