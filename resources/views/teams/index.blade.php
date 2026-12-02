@@ -45,27 +45,6 @@
                     </table>
                 </div>
 
-                <div class="team">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Team 1</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr><td>Team test</td></tr>
-                            <tr><td>Team test</td></tr>
-                            <tr><td>Team test</td></tr>
-                            <tr><td>Team test</td></tr>
-                            <tr><td>Team test</td></tr>
-                            <tr><td>Team test</td></tr>
-                            <tr><td>Team test</td></tr>
-                            <tr><td>Team test</td></tr>
-                            <tr><td>Team test</td></tr>
-                        </tbody>
-                    </table>
-                </div>
-                
             </div>
 
 
