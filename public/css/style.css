@@ -77,18 +77,6 @@ header a{
     align-items: center;
     flex-direction: column;
 }
-
-.teams{
-    display: flex;
-    flex-direction: row;
-
-}
-.team{
-    margin: 50px;
-    padding: 20px;
-    border: black 3px solid;
-    border-radius: 10px;
-}
 .gameTable{
     display: flex;
     align-items: flex-start;
