@@ -18,7 +18,10 @@ class TeamFactory extends Factory
     public function definition(): array
     {
         return [
-            //
+            'name' => fake()->name(),
+            'players' => json_encode([fake()->name(), fake()->name(), fake()->name(), fake()->name(), fake()->name()]),
+            'points' => fake()->randomNumber(),
+            'wins' => fake()->randomNumber(),
         ];
     }
 }

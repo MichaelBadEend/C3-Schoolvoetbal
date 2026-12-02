@@ -3,6 +3,7 @@
 namespace Database\Factories;
 
 use App\Models\Game;
+use App\Models\Team;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
 /**
@@ -19,10 +20,10 @@ class GameFactory extends Factory
     {
         return [
             'match_location' => fake()->city(),
-            'match_time' => fake()->time(),
+            'match_time' => now(),
             'match_round' => fake()->randomNumber(),
-            
-
+            'team_1_id' => Team::factory(),
+            'team_2_id' => Team::factory(),
             'score_team_1' => fake()->randomNumber(),
             'score_team_2' => fake()->randomNumber(),
         ];
