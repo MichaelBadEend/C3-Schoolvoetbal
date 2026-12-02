@@ -16,7 +16,11 @@
                 <a href="#">Alle teams</a>
                 <a href="#">Komende wedstrijden</a>
                 <a href="#">Leaderbord</a>
-                <a href="#">Maak wedstrijd</a>
+                @auth
+                    @if(auth()->user()->is_admin)
+                        <a href="#">Maak competitie</a>
+                    @endif
+                @endauth
             </nav>
         </div>
         <div class="content">
