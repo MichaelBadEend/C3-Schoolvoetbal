@@ -29,8 +29,8 @@ Route::middleware(['auth', 'admin'])->group(function () {
 });
 Route::get('/teams', [TeamController::class, 'index'])->name('teams');
 
-Route::get('/k-w', function () {
-    return view('komendeWedstrijden');
+Route::get('/commingGames', function () {
+    return view('commingGames');
 });
 Route::get('/leaderbord', function () {
     return view('leaderbord');
