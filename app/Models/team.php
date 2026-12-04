@@ -9,6 +9,14 @@ class Team extends Model
 {
     use HasFactory;
 
+    protected $fillable = [
+        'name',
+        'players',
+        'points',
+        'wins',
+        'in_competition'
+    ];
+
     public function games()
     {
         return $this->hasMany(Game::class);

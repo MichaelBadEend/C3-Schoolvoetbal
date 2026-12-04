@@ -21,7 +21,7 @@
                             <a href="#">Maak competitie</a>
                         @endif
                         @if(auth()->user()->is_coach || auth()->user()->is_admin)
-                            <a href="/coach">Maak team</a>
+                            <a href="/coach">Jouw team</a>
                         @endif
                     @endauth
                 </nav>
