@@ -14,9 +14,9 @@ return new class extends Migration
         Schema::create('teams', function (Blueprint $table) {
             $table->id();
             $table->string('name');
-            $table->json('players');
-            $table->integer('points');
-            $table->integer('wins');
+            $table->json('players')->nullable();
+            $table->integer('points')->default(0);
+            $table->integer('wins')->default(0);
             $table->boolean('in_competition')->default(false);
             $table->timestamps();
         });
