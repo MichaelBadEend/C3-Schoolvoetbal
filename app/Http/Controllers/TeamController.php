@@ -13,4 +13,29 @@ class TeamController extends Controller
 
         return view('teams.index')->with('teams', $teams);
     }
+
+    public function edit(Team $team)
+    {
+        return view('teams.edit', compact('team'));
+    }
+
+    public function update(Request $request, Team $team)
+    {
+        $validated = $request->validate([
+            'player_name' => ['required', 'string', 'max:255'],
+        ]);
+
+        $players = json_decode((string) $team->players, true);
+
+        if (! is_array($players)) {
+            $players = [];
+        }
+
+        $players[] = trim($validated['player_name']);
+        $team->players = json_encode($players);
+        $team->save();
+
+        return redirect()->route('teams')
+            ->with('status', 'De speler is toegevoegd aan het team.');
+    }
 }
