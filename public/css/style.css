@@ -140,3 +140,24 @@ header a{
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 0px 20px 0 rgba(0, 0, 0, 0.19);
     background-color: rgb(249, 249, 249);
 }
+
+.leaderboardTables {
+    justify-content: center;
+    width: 100%;
+}
+
+.leaderboardTable table {
+    width: 420px;
+}
+
+.leaderboardTable td {
+    width: 50%;
+}
+
+.leaderboardTable td:first-child {
+    text-align: left;
+}
+
+.leaderboardTable td:last-child {
+    text-align: right;
+}

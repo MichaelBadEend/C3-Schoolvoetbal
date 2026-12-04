@@ -40,9 +40,7 @@ Route::put('/teams/{team}', [TeamController::class, 'update'])->name('teams.upda
 Route::get('/comingGames', function () {
     return view('comingGames');
 });
-Route::get('/leaderbord', function () {
-    return view('leaderbord');
-});
+Route::get('/leaderbord', [TeamController::class, 'leaderboard'])->name('leaderbord');
 Route::get('/creategame', function () {
     return view('createGame');
 });

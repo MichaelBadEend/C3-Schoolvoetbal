@@ -27,7 +27,7 @@ class TeamController extends Controller
 
         $players = json_decode((string) $team->players, true);
 
-        if (! is_array($players)) {
+        if (!is_array($players)) {
             $players = [];
         }
 
@@ -37,5 +37,18 @@ class TeamController extends Controller
 
         return redirect()->route('teams')
             ->with('status', 'De speler is toegevoegd aan het team.');
+    }
+
+    public function leaderboard()
+    {
+        $topPointsTeams = Team::orderByDesc('points')
+            ->take(5)
+            ->get();
+
+        $topWinsTeams = Team::orderByDesc('wins')
+            ->take(5)
+            ->get();
+
+        return view('leaderbord', compact('topPointsTeams', 'topWinsTeams'));
     }
 }
