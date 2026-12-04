@@ -44,15 +44,8 @@ Route::get('/leaderbord', [TeamController::class, 'leaderboard'])->name('leaderb
 Route::get('/creategame', function () {
     return view('createGame');
 });
-Route::get('/leaderbord', function () {
-    return view('leaderbord');
-});
 
 Route::resource('/coach', CoachController::class);
-
-// Route::get('/creategame', function () {
-//     return view('createGame');
-// });
 
 // -_-
 //whitewolf69!
