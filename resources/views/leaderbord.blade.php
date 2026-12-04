@@ -2,7 +2,7 @@
     <div class="wrapper">
         <h1>Leaderboard</h1>
 
-        <div class="gameTable leaderboardTables">
+        <div class="gameTable">
             <div class="leaderboardTable">
                 <table>
                     <thead>
