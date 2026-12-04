@@ -20,6 +20,9 @@
                         @if(auth()->user()->is_admin)
                             <a href="#">Maak competitie</a>
                         @endif
+                        @if(auth()->user()->is_coach || auth()->user()->is_admin)
+                            <a href="/coach">Maak team</a>
+                        @endif
                     @endauth
                 </nav>
             </div>

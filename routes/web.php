@@ -2,6 +2,7 @@
 
 use App\Actions\Fortify\CreateNewUser;
 use App\Http\Controllers\AdminController;
+use App\Http\Controllers\CoachController;
 use Illuminate\Http\Request;
 use App\Http\Controllers\TeamController;
 use Illuminate\Support\Facades\Route;
@@ -27,7 +28,14 @@ Route::middleware(['auth', 'admin'])->group(function () {
 
     Route::get('/admin', [AdminController::class, 'index']);
 });
+
+Route::middleware(['auth', 'coach'])->group(function() {
+    Route::get('/coach', [CoachController::class, 'createTeam']);
+});
+
 Route::get('/teams', [TeamController::class, 'index'])->name('teams');
+Route::get('/teams/{team}/edit', [TeamController::class, 'edit'])->name('teams.edit');
+Route::put('/teams/{team}', [TeamController::class, 'update'])->name('teams.update');
 
 Route::get('/comingGames', function () {
     return view('comingGames');
