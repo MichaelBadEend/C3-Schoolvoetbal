@@ -6,11 +6,19 @@
             <h3>Login</h3>
             <form action="{{ route('login') }}" method="POST">
                 @csrf
-                <label for="email">Email: </label>
-                <input type="email" name="email">
+                <div class="formGroup">
+                    <label for="email">Email: </label>
+                    <div class="inputFormContact">
+                        <input type="email" placeholder="Vul email in:" name="email">
+                    </div>
+                </div>
                 <br>
-                <label for="password">Wachtwoord: </label>
-                <input type="password" name="password">
+                <div class="formGroup">
+                    <label for="password">Wachtwoord: </label>
+                    <div class="inputFormContact">
+                        <input type="password" placeholder="Vul wachtwoord in:" name="password">
+                    </div>
+                </div>
                 <br>
                 <input type="submit" value="Login">
             </form>

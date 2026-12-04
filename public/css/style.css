@@ -134,7 +134,7 @@ header a{
 
 .login{
     margin-top: 200px;
-    padding: 30px;
+    padding: 40px;
     border: black 1px solid;
     border-radius: 10px;
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 0px 20px 0 rgba(0, 0, 0, 0.19);
@@ -170,4 +170,9 @@ header a{
 
 .leaderboardTable td:last-child {
     text-align: right;
+}
+
+.inputFormContact{
+    float: right;
+    padding-left: 10px;
 }
