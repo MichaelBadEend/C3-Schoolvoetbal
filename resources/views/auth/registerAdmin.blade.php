@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="{{ asset ('css/style.css') }}">
+
 <div class="wrapper">
     <form action="{{ route('registerAdmin.store') }}" method="POST">
         @csrf
