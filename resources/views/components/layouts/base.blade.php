@@ -9,20 +9,23 @@
 <body>
     <x-header />
     <main>
-        <div class="sidebar">
-            <nav>
-                <a href="/">Home</a>
-                <a href="{{ route('teams') }}">Alle teams</a>
-                <a href="/comingGames">Komende wedstrijden</a>
-                <a href="leaderbord">Leaderbord</a>
-                @auth
-                    @if(auth()->user()->is_admin)
-                        <a href="#">Maak competitie</a>
-                    @endif
-                @endauth
-            </nav>
+        <div class="flexbox">
+            <div class="sidebar">
+                <nav>
+                    <a href="/">Home</a>
+                    <a href="{{ route('teams') }}">Alle teams</a>
+                    <a href="/comingGames">Komende wedstrijden</a>
+                    <a href="leaderbord">Leaderbord</a>
+                    @auth
+                        @if(auth()->user()->is_admin)
+                            <a href="#">Maak competitie</a>
+                        @endif
+                    @endauth
+                </nav>
+            </div>
+            {{ $slot }}
         </div>
-        {{ $slot }}
+
     </main>
 </body>
 </html>
