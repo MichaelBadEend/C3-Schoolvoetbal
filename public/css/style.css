@@ -176,3 +176,9 @@ header a{
     float: right;
     padding-left: 10px;
 }
+
+.formgroup{
+    margin: 5px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
