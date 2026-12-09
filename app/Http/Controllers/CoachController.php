@@ -12,7 +12,9 @@ class CoachController extends Controller
      */
     public function index()
     {
-        return view('coach.index');
+        $teams = Team::all();
+
+        return view('coach.index')->with('teams', $teams);
     }
 
     /**
@@ -57,7 +59,13 @@ class CoachController extends Controller
      */
     public function update(Request $request, string $id)
     {
-        //
+        $validated = $this->validateForm($request);
+
+        $team = Team::findOrFail($id);
+
+        $team->update($validated);
+
+        return redirect()->route('coach.index');
     }
 
     /**
@@ -65,6 +73,10 @@ class CoachController extends Controller
      */
     public function destroy(string $id)
     {
-        //
+        $team = Team::findOrFail($id);
+
+        $team->delete();
+
+        return redirect()->route('coach.index');
     }
 }

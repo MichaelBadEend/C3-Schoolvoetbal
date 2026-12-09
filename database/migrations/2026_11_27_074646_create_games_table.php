@@ -16,8 +16,8 @@ return new class extends Migration
             $table->string('match_location');
             $table->dateTime('match_time');
             $table->integer('match_round');
-            $table->foreignId('team_1_id')->references('id')->on('teams');
-            $table->foreignId('team_2_id')->references('id')->on('teams');
+            $table->foreignId('team_1_id')->constrained('teams')->cascadeOnDelete();
+            $table->foreignId('team_2_id')->constrained('teams')->cascadeOnDelete();
             $table->integer('score_team_1');
             $table->integer('score_team_2');
             $table->timestamps();
