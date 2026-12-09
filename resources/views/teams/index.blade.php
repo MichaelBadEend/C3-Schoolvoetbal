@@ -20,9 +20,13 @@
                                 @foreach (json_decode($team->players,) ?? [] as $player)
                                     <tr><td>{{ $player }}</td></tr>
                                 @endforeach
+                                <tr class="addPlayerButton">
+                                    <td>
+                                        <a href="{{route('teams.edit', $team)}}">Speler toevoegen</a>
+                                    </td>
+                                </tr>
                             </tbody>
                         </table>
-                        <a href="{{ route('teams.edit', $team) }}">Speler toevoegen</a>
                     </div>
                 @endforeach
             </div>
