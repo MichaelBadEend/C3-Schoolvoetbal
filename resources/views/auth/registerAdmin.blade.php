@@ -6,28 +6,46 @@
             <h3>Create account</h3>
             <form action="{{ route('registerAdmin.store') }}" method="POST">
                 @csrf
-                <label for="name">Naam: </label>
-                <input type="text" name="name">
+                <div class="formgroup">
+                    <label for="name">Naam: </label>
+                    <input type="text" placeholder="Vul naam in:" name="name">
+                </div>
+
                 <br>
-                <label for="email">Email: </label>
-                <input type="email" name="email">
+                <div class="formgroup">
+                    <label for="email">Email: </label>
+                    <input type="email" placeholder="Vul email in:" name="email">
+                </div>
+
                 <br>
-                <label for="password">Wachtwoord: </label>
-                <input type="password" name="password">
+                <div class="formgroup">
+                    <label for="password">Wachtwoord: </label>
+                    <input type="password" placeholder="Vul wachtwoord in:" name="password">
+                </div>
+
                 <br>
-                <label for="password_confirmation">Wachtwoord herhalen: </label>
-                <input type="password" name="password_confirmation">
+                <div class="formgroup">
+                    <label for="password_confirmation">Wachtwoord herhalen: </label>
+                    <input type="password" placeholder="Vul wachtwoord in:" name="password_confirmation">
+                </div>
+
                 <br>
                 @auth
+                <div class="formgroup">
                     <label for="is_coach">
                         Coach
                         <input type="checkbox" name="is_coach" id="is_coach" value="1">
                     </label>
+                </div>
+
                     <br>
+                <div class="formgroup">
                     <label for="is_admin">
                         Admin
                         <input type="checkbox" name="is_admin" id="is_admin" value="1">
                     </label>
+                </div>
+
                     <br>
                 @endauth
                 <input type="submit" value="Registreren">
