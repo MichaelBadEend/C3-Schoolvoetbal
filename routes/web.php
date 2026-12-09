@@ -3,6 +3,7 @@
 use App\Actions\Fortify\CreateNewUser;
 use App\Http\Controllers\AdminController;
 use App\Http\Controllers\CoachController;
+use App\Http\Controllers\MatchesController;
 use Illuminate\Http\Request;
 use App\Http\Controllers\TeamController;
 use Illuminate\Support\Facades\Route;
@@ -46,6 +47,7 @@ Route::get('/creategame', function () {
 });
 
 Route::resource('/coach', CoachController::class);
+Route::resource('/admin', AdminController::class);
 
 // -_-
 //whitewolf69!

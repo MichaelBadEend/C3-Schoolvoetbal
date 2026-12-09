@@ -18,7 +18,7 @@
                     <a href="leaderbord">Leaderbord</a>
                     @auth
                         @if(auth()->user()->is_admin)
-                            <a href="#">Maak competitie</a>
+                            <a href="{{route('admin.index')}}">Maak competitie</a>
                         @endif
                         @if(auth()->user()->is_coach || auth()->user()->is_admin)
                             <a href="/coach">Jouw team</a>
