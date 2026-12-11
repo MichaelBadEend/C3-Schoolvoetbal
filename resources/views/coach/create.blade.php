@@ -1,6 +1,6 @@
 <x-layouts.base>
     <div class="wrapper">
-        <h1>Creëer een team</h1>
+
         @if ($errors->any())
         <ul>
             @foreach ($errors->all() as $error)
@@ -8,18 +8,24 @@
             @endforeach
         </ul>
         @endif
+        <div class="login">
+            <h1>Creëer een team</h1>
+            <form action="{{route('coach.store')}}" method="POST">
+                @csrf
+                <div class="formgroup">
+                    <label for="name">Team naam:</label>
+                    <input type="text" placeholder="Team naam:" name="name">
+                </div>
+                <div class="submit">
+                    <div class="form-group">
+                        <input type="submit" value="Creëer">
+                    </div>
+                </div>
 
-        <form action="{{route('coach.store')}}" method="POST">
-            @csrf
-            <div class="form-group">
-                <label for="name">Team naam:</label>
-                <input type="text" name="name">
-            </div>
-            <div class="form-group">
-                <input type="submit" value="Ok">
-            </div>
 
-        </form>
+            </form>
+        </div>
+
 
 
     </div>

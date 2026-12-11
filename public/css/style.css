@@ -182,3 +182,11 @@ header a{
     display: grid;
     grid-template-columns: 1fr 1fr;
 }
+
+.submit{
+    text-align: center;
+}
+
+.form-group{
+    margin: 15px;
+}
