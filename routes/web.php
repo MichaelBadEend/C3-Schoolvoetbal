@@ -37,6 +37,8 @@ Route::middleware(['auth', 'coach'])->group(function() {
 Route::get('/teams', [TeamController::class, 'index'])->name('teams');
 Route::get('/teams/{team}/edit', [TeamController::class, 'edit'])->name('teams.edit');
 Route::put('/teams/{team}', [TeamController::class, 'update'])->name('teams.update');
+//Route::put('/teams/{team}', [TeamController::class, 'deletePlayer'])->name('teams.deletePlayer');
+
 
 Route::get('/comingGames', function () {
     return view('comingGames');

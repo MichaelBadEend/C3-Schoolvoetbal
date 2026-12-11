@@ -16,11 +16,21 @@
                             <thead>
                                 <tr>
                                     <th>{{ $team->name }}</th>
+                                    {{-- <th>Verwijderen</th> --}}
                                 </tr>
                             </thead>
                             <tbody>
                                 @foreach (json_decode($team->players,) ?? [] as $player)
-                                    <tr><td>{{ $player }}</td></tr>
+                                    <tr>
+                                        <td>{{ $player }}</td>
+                                        {{-- <td>
+                                            <form action="{{ route('teams.deletePlayer', $team->id) }}" method="POST">
+                                                @csrf
+                                                @method('PUT')
+                                                <input type="submit" value="Verwijderen">
+                                            </form>
+                                        </td> --}}
+                                    </tr>
                                 @endforeach
                                 <tr class="addPlayerButton">
                                     <td>
@@ -28,7 +38,7 @@
                                         <form action="{{ route('coach.destroy', $team->id) }}" method="POST">
                                             @csrf
                                             @method('DELETE')
-                                            <input type="submit" value="Verwijderen">
+                                            <input type="submit" value="Team verwijderen">
                                         </form>
                                     </td>
                                 </tr>
