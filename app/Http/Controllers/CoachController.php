@@ -33,7 +33,6 @@ class CoachController extends Controller
         $validated = $request->validate([
             'name' => 'required|string',
         ]);
-        //dd($request);
         Team::create($validated);
         return redirect()->route('coach.index');
     }
@@ -73,6 +72,10 @@ class CoachController extends Controller
      */
     public function destroy(string $id)
     {
-        
+        $team = Team::findOrFail($id);
+
+        $team->delete();
+
+        return redirect()->route('coach.index');
     }
 }
