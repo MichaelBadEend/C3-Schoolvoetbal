@@ -19,7 +19,6 @@ class TournamentFactory extends Factory
     {
         return [
             'name' => fake()->name(),
-            'description' => fake()->text(),
         ];
     }
 }

@@ -90,6 +90,36 @@ header a{
     margin-top: 20px;
 }
 
+.gameDetails,
+.upcomingGame{
+    width: 100%;
+}
+
+.gameDetails{
+    text-align: center;
+}
+
+.upcomingMatch{
+    width: 100%;
+    justify-content: center;
+}
+
+.competitionTable{
+    width: 100%;
+    justify-content: flex-start;
+    gap: 0;
+    overflow-x: auto;
+}
+
+.competitionTable table{
+    width: 100%;
+    min-width: 700px;
+}
+
+.competitionTable__noWrap{
+    white-space: nowrap;
+}
+
 .allTeam{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -104,7 +134,6 @@ header a{
     border: none;
     box-shadow: none;
     font-weight: bold;
-    margin-top: 70px;
 }
 .gameTable table{
     width: 220px;

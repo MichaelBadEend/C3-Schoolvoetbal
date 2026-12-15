@@ -8,9 +8,7 @@ use Illuminate\Http\Request;
 use App\Http\Controllers\TeamController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('home');
-});
+Route::get('/', [MatchesController::class, 'home']);
 
 Route::get('/register', function () {
     return view('auth.register');
@@ -27,7 +25,7 @@ Route::middleware(['auth', 'admin'])->group(function () {
         return redirect('/')->with('status', 'Het account is aangemaakt.');
     })->name('registerAdmin.store');
 
-    Route::get('/admin', [AdminController::class, 'index']);
+    Route::resource('/admin', AdminController::class);
 });
 
 Route::middleware(['auth', 'coach'])->group(function() {
@@ -40,16 +38,12 @@ Route::put('/teams/{team}', [TeamController::class, 'update'])->name('teams.upda
 //Route::put('/teams/{team}', [TeamController::class, 'deletePlayer'])->name('teams.deletePlayer');
 
 
-Route::get('/comingGames', function () {
-    return view('comingGames');
-});
+Route::get('/comingGames', [MatchesController::class, 'index']);
 Route::get('/leaderbord', [TeamController::class, 'leaderboard'])->name('leaderbord');
 Route::get('/creategame', function () {
     return view('createGame');
 });
 
 Route::resource('/coach', CoachController::class);
-Route::resource('/admin', AdminController::class);
-
 // -_-
 //whitewolf69!

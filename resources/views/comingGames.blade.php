@@ -1,47 +1,13 @@
 <x-layouts.base>
     <div class="wrapper">
-        <h1>Komende Wedstrijd</h1>
+        <h1>Komende Wedstrijden</h1>
 
-        <div class="gameTable">
-            <table>
-                <thead>
-                    <tr>
-                        <th>Team 1</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr><td>Team test</td></tr>
-                    <tr><td>Team test</td></tr>
-                    <tr><td>Team test</td></tr>
-                    <tr><td>Team test</td></tr>
-                    <tr><td>Team test</td></tr>
-                    <tr><td>Team test</td></tr>
-                    <tr><td>Team test</td></tr>
-                    <tr><td>Team test</td></tr>
-                    <tr><td>Team test</td></tr>
-                </tbody>
-            </table>
-
-            <span>vs</span>
-
-            <table>
-                <thead>
-                    <tr>
-                        <th>Team 2</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr><td>Team test</td></tr>
-                    <tr><td>Team test</td></tr>
-                    <tr><td>Team test</td></tr>
-                    <tr><td>Team test</td></tr>
-                    <tr><td>Team test</td></tr>
-                    <tr><td>Team test</td></tr>
-                    <tr><td>Team test</td></tr>
-                    <tr><td>Team test</td></tr>
-                    <tr><td>Team test</td></tr>
-                </tbody>
-            </table>
-        </div>
+        @forelse ($games as $game)
+            <section class="upcomingGame">
+                @include('partials.upcoming-game', ['game' => $game])
+            </section>
+        @empty
+            <p>Er zijn momenteel geen komende wedstrijden.</p>
+        @endforelse
     </div>
 </x-layouts.base>
