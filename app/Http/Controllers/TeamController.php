@@ -38,6 +38,13 @@ class TeamController extends Controller
         return redirect()->route('teams')
             ->with('status', 'De speler is toegevoegd aan het team.');
     }
+    public function deletePlayer(string $id)
+    {
+        $team = Team::findOrFail($id);
+        $players = json_decode((string) $team->players, true);
+
+        dd($players);
+    }
 
     public function leaderboard()
     {

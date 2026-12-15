@@ -8,6 +8,7 @@ use Illuminate\Database\Eloquent\Factories\Factory;
 /**
  * @extends Factory<Team>
  */
+
 class TeamFactory extends Factory
 {
     /**
